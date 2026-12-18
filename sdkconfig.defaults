@@ -1,0 +1,4 @@
+# Rust std needs a bigger main-task stack than the ESP-IDF default
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8000
+# Don't let the idle task watchdog fire while we're busy-looping on the display
+CONFIG_ESP_TASK_WDT_EN=n
